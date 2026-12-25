@@ -1,11 +1,11 @@
-# Kanhaiya Pathak — Portfolio
+# Parineet Gupta — Portfolio
 
 [![Live on Vercel](https://img.shields.io/badge/Live%20Site-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kanhaiya-pathak-portfolio.vercel.app)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 
-Personal portfolio website for **Kanhaiya Pathak** — AI/ML Engineer, Full-Stack Developer, and Computer Science & Engineering undergraduate at G H Raisoni University, Nagpur.
+Personal portfolio website for **Parineet Gupta** — AI/ML Engineer, Full-Stack Developer, and Computer Science & Engineering undergraduate at G H Raisoni University, Nagpur.
 
-**Live Production URL:** https://kanhaiya-pathak-portfolio.vercel.app
+
 
 ---
 

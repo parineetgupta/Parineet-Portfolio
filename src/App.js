@@ -20,12 +20,12 @@ import {
 } from "lucide-react";
 import "@/App.css";
 
-const CONTACT_ENDPOINT = "https://formsubmit.co/ajax/shantanupathak811@gmail.com";
+const CONTACT_ENDPOINT = "https://formsubmit.co/ajax/parineet.gupta.dev@gmail.com";
 const ASSETS = {
-  resume: "/assets/Kanhaiya_Pathak_Resume.pdf",
-  photo: "/assets/kanhaiya-portrait.jpg",
+  resume: "/assets/Parineet_Gupta_Resume.pdf",
   certificate: "/assets/cojag-internship-certificate.jpg",
   paper: "/assets/AeroTempest_AI_Research_Paper.pdf",
+  paper2: "/assets/India_Storm_Prediction_Platform_Paper.pdf",
 };
 
 const projects = [
@@ -60,44 +60,32 @@ const projects = [
     description:
       "Analyzed 3,900+ customer transactions ($59.76 avg order, 27% subscription rate) with SQL, Python, and Power BI to surface category and age-group revenue drivers.",
     tags: ["Power BI", "SQL", "Python", "Data Analysis"],
-    link: "https://github.com/kpathak-ds/data-science-project",
+    link: "https://github.com/parineetgupta/customer_data_analysis",
     image: "/assets/projects/customer-behavior-dashboard.png",
     tone: "orange",
     live: false,
   },
   {
     id: "04",
-    name: "E-commerce Analytics",
+    name: "MaxArc Auto Analytics",
     eyebrow: "Business intelligence",
     description:
-      "50,000+ sales records transformed into regional revenue stories, trends, and decisions.",
-    tags: ["Power BI", "Excel", "SQL", "Power Query", "DAX"],
-    link: "https://github.com/kpathak-ds/ecommerce-sales-dashboard-powerbi",
-    image: "/assets/projects/ecommerce-analytics.png",
+      "Interactive Power BI dashboard tracking 149K+ ride-sharing bookings, fleet utilization, driver ratings, payment methods, and location-based KPIs.",
+    tags: ["Power BI", "DAX", "Power Query", "Data Modeling"],
+    link: "https://github.com/parineetgupta/maxarc-powerbi",
+    image: "/assets/projects/maxarc-powerbi.png",
     tone: "blue",
     live: false,
   },
   {
     id: "05",
-    name: "Handwritten Digit Recognition",
-    eyebrow: "Computer vision & OCR",
-    description:
-      "MNIST-trained CNN classifier (60K+ samples) with OpenCV preprocessing and EasyOCR across 5 input modes: Canvas, Image, Camera, Video, and Multi-Digit OCR.",
-    tags: ["CNN", "TensorFlow", "OpenCV", "EasyOCR", "Streamlit"],
-    link: "https://handwritten-digit-recognition-cnn-kanhaiyapathak.streamlit.app",
-    image: "/assets/projects/handwritten-digit-recognition.png",
-    tone: "pink",
-    live: true,
-  },
-  {
-    id: "06",
-    name: "Kinetic Armour",
+    name: "SummitSphere",
     eyebrow: "Full-stack web application",
     description:
-      "Full-stack gym and fitness platform featuring membership plans, training programs, class schedules, and online registration backed by Node.js and Express.",
-    tags: ["HTML5", "CSS3", "JavaScript", "Node.js", "Express"],
-    link: "https://kinetic-armour.vercel.app",
-    image: "/assets/projects/kinetic-armour.png",
+      "A premium documentary expedition platform featuring interactive 3D Three.js visuals, smooth GSAP & Lenis motion, user profiles, and Firebase-backed media management.",
+    tags: ["Next.js", "TypeScript", "Three.js", "Firebase", "Tailwind CSS"],
+    link: "https://summitspheree.vercel.app",
+    image: "/assets/projects/summitsphere.png",
     tone: "violet",
     live: true,
   },
@@ -219,11 +207,11 @@ function App() {
       <div className="nav-wrap">
         <header className="nav">
           <button className="brand" data-testid="brand-home" onClick={() => scrollTo("home")}>
-            <span className="kp-mark">KP</span>
+            <span className="kp-mark">PG</span>
             <span>
-              Kanhaiya
+              Parineet
               <br />
-              <em>Pathak</em>
+              <em>Gupta</em>
             </span>
           </button>
           <nav className={menu ? "nav-links open" : "nav-links"} aria-label="Primary navigation">
@@ -241,15 +229,15 @@ function App() {
             <a
               className="nav-pill"
               data-testid="nav-email-button"
-              href="mailto:shantanupathak811@gmail.com?subject=Portfolio%20Inquiry"
-              aria-label="Email Kanhaiya Pathak directly"
+              href="mailto:parineet.gupta.dev@gmail.com?subject=Portfolio%20Inquiry"
+              aria-label="Email Parineet Gupta directly"
             >
               <Mail size={13} /> <span>Email</span>
             </a>
             <a
               className="nav-pill nav-pill-whatsapp"
               data-testid="nav-whatsapp-button"
-              href="https://wa.me/919325152320?text=Hi%20Kanhaiya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
+              href="https://wa.me/919370787907?text=Hi%20Parineet%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
               target="_blank"
               rel="noreferrer"
               aria-label="Connect on WhatsApp"
@@ -260,7 +248,7 @@ function App() {
               className="resume-btn"
               data-testid="nav-resume-button"
               href={ASSETS.resume}
-              download="Kanhaiya_Pathak_Resume.pdf"
+              download="Parineet_Gupta_Resume.pdf"
             >
               <Download size={14} /> Resume
             </a>
@@ -315,19 +303,6 @@ function App() {
                 </button>
               </div>
             </div>
-            <div className="hero-portrait-wrap">
-              <div
-                className="hero-portrait"
-                style={{ backgroundImage: `url(${ASSETS.photo})` }}
-                role="img"
-                aria-label="Portrait of Kanhaiya Pathak"
-              >
-                <div className="hero-visual-caption">
-                  <span>001 / 005</span>
-                  <span>Kanhaiya Pathak</span>
-                </div>
-              </div>
-            </div>
           </div>
           <div className="hero-bottom">
             <span>Nagpur, Maharashtra, India</span>
@@ -366,7 +341,7 @@ function App() {
               </h2>
               <div className="about-body">
                 <p>
-                  I’m Kanhaiya Pathak, a Computer Science and Engineering undergraduate at G H
+                  I’m Parineet Gupta, a Computer Science and Engineering undergraduate at G H
                   Raisoni University, Nagpur. Comfortable moving from raw data (SQL, Pandas, Power
                   BI) to a working application (FastAPI, PostgreSQL, TensorFlow, OpenCV).
                 </p>
@@ -414,7 +389,7 @@ function App() {
               <div className="timeline-card">
                 <div className="timeline-top">
                   <span className="tag">INTERNSHIP · COMPLETED</span>
-                  <span>JUN 08, 2026 — NOV 18, 2026</span>
+                  <span>JUN 08, 2026 — OCT 28, 2026</span>
                 </div>
                 <h3>
                   AI/ML Intern <small>↗</small>
@@ -535,21 +510,6 @@ function App() {
                   <strong>Languages:</strong> English (Professional) · Hindi (Native) · Marathi
                   (Professional)
                 </p>
-                <div className="course-list">
-                  {[
-                    "Data Structures & Algorithms",
-                    "Database Management Systems (DBMS)",
-                    "Operating Systems",
-                    "Computer Networks",
-                    "Artificial Intelligence",
-                    "Machine Learning",
-                  ].map((course, i) => (
-                    <div key={course}>
-                      <span>0{i + 1}</span>
-                      {course}
-                    </div>
-                  ))}
-                </div>
               </div>
 
               <div className="edu-card" data-testid="education-card">
@@ -698,6 +658,63 @@ function App() {
                 </span>
               </a>
             </div>
+            <div className="research-card" style={{ marginTop: "24px" }}>
+              <div>
+                <p className="eyebrow">IEEE MANUSCRIPT · 2026</p>
+                <h2>
+                  India Storm
+                  <br />
+                  <span>Prediction Platform</span>
+                </h2>
+                <p className="research-subtitle">
+                  An AI-Driven Multi-Model System for Localized Storm Risk Forecasting and Decision
+                  Support
+                </p>
+                <p className="research-copy">
+                  A full-stack AI-driven forecasting system combining multiple machine learning
+                  classifiers (Random Forest, Logistic Regression, Gradient Boosting, and MLP), live
+                  Open-Meteo APIs, SQLite caching, fallback heuristics, and an interactive React
+                  dashboard to estimate localized storm risk across 70+ Indian cities with
+                  explainable insights.
+                </p>
+                <div className="research-tags">
+                  Python · FastAPI · SQLAlchemy · SQLite · React · Vite · Scikit-learn · Open-Meteo
+                </div>
+                <div className="research-actions">
+                  <a
+                    className="primary-btn"
+                    href={ASSETS.paper2}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-testid="research-read-button-2"
+                  >
+                    Read Paper <ExternalLink size={15} />
+                  </a>
+                  <a
+                    className="cert-btn"
+                    href={ASSETS.paper2}
+                    download="India_Storm_Prediction_Platform_Paper.pdf"
+                    data-testid="research-download-button-2"
+                  >
+                    <Download size={14} /> Download PDF
+                  </a>
+                </div>
+              </div>
+              <a
+                className="paper-orbit"
+                href={ASSETS.paper2}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open India Storm Prediction Platform research paper PDF"
+              >
+                <div className="paper-ring" />
+                <span>
+                  IEEE FORMAT
+                  <br />
+                  OPEN PDF ↗
+                </span>
+              </a>
+            </div>
           </Reveal>
         </section>
 
@@ -725,7 +742,7 @@ function App() {
                   </span>
                   <span className="credential-badge">UPDATED 2026</span>
                 </div>
-                <h3>Kanhaiya Pathak</h3>
+                <h3>Parineet Gupta</h3>
                 <p className="credential-sub">
                   B.Tech in Computer Science &amp; Engineering · G H Raisoni University (May 2027)
                 </p>
@@ -747,7 +764,7 @@ function App() {
                   <a
                     className="primary-btn"
                     href={ASSETS.resume}
-                    download="Kanhaiya_Pathak_Resume.pdf"
+                    download="Parineet_Gupta_Resume.pdf"
                   >
                     <Download size={15} /> Download Resume
                   </a>
@@ -764,11 +781,11 @@ function App() {
                   <span className="credential-eyebrow">
                     <Award size={14} /> INTERNSHIP CERTIFICATE · VERIFIED
                   </span>
-                  <span className="credential-badge">JUN – NOV 2026</span>
+                  <span className="credential-badge">JUN – OCT 2026</span>
                 </div>
                 <h3>COJAG Smart Technology Pvt. Ltd.</h3>
                 <p className="credential-sub">
-                  AI/ML Intern · Software Department · Nagpur, Maharashtra (08 Jun – 18 Nov 2026)
+                  AI/ML Intern · Software Department · Nagpur, Maharashtra (08 Jun – 28 Oct 2026)
                 </p>
                 <div className="credential-certs">
                   <span className="credential-certs-label">Additional Certifications</span>
@@ -820,11 +837,11 @@ function App() {
                   ambitious ideas.
                 </p>
                 <div className="direct-links">
-                  <a href="mailto:shantanupathak811@gmail.com" data-testid="email-link">
-                    <Mail size={16} /> shantanupathak811@gmail.com
+                  <a href="mailto:parineet.gupta.dev@gmail.com" data-testid="email-link">
+                    <Mail size={16} /> parineet.gupta.dev@gmail.com
                   </a>
-                  <a href="tel:+919325152320" data-testid="phone-link">
-                    +91 93251 52320
+                  <a href="tel:+919370787907" data-testid="phone-link">
+                    +91 9370787907
                   </a>
                   <span>
                     <MapPin size={16} /> Nagpur, Maharashtra, India
@@ -833,14 +850,14 @@ function App() {
                 <div className="quick-connect-row">
                   <a
                     className="primary-btn"
-                    href="mailto:shantanupathak811@gmail.com?subject=Portfolio%20Inquiry"
+                    href="mailto:parineet.gupta.dev@gmail.com?subject=Portfolio%20Inquiry"
                     data-testid="direct-mail-button"
                   >
                     <Mail size={15} /> Email me directly <ArrowUpRight size={15} />
                   </a>
                   <a
                     className="cert-btn"
-                    href="https://wa.me/919325152320?text=Hi%20Kanhaiya%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
+                    href="https://wa.me/919370787907?text=Hi%20Parineet%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
                     target="_blank"
                     rel="noreferrer"
                     data-testid="whatsapp-link"
@@ -850,7 +867,7 @@ function App() {
                 </div>
                 <div className="social-links">
                   <a
-                    href="https://github.com/kpathak-ds"
+                    href="https://github.com/parineetgupta"
                     target="_blank"
                     rel="noreferrer"
                     data-testid="github-link"
@@ -858,7 +875,7 @@ function App() {
                     <Github size={16} /> GitHub
                   </a>
                   <a
-                    href="https://www.linkedin.com/in/contactkanhaiyapathak/"
+                    href="https://www.linkedin.com/in/parineetgupta"
                     target="_blank"
                     rel="noreferrer"
                     data-testid="linkedin-link"
@@ -929,14 +946,14 @@ function App() {
 
       <footer className="footer section-shell">
         <div className="footer-brand">
-          <span className="kp-mark">KP</span>
+          <span className="kp-mark">PG</span>
           <span>
             Turning ideas into
             <br />
             <em>intelligent solutions.</em>
           </span>
         </div>
-        <span>© {new Date().getFullYear()} Kanhaiya Pathak</span>
+        <span>© {new Date().getFullYear()} Parineet Gupta</span>
         <button data-testid="footer-top-button" onClick={() => scrollTo("home")}>
           Back to top ↑
         </button>
